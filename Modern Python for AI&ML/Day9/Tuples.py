@@ -11,7 +11,19 @@ print(my_tuple)
 # Mutable?         NO (can't be modify)   Yes (can be modify
 # Allow Duplicate  Yes                    No
 
-my_tuple = (1, 2, 1, 3, 1, 4)
 
+# Tuple's Method:
+my_tuple = (1, 2, 1, 3, 1, 4)
+print(len(my_tuple))
 print(my_tuple.index(1))
 print(my_tuple.count(1))
+
+# Slicing
+print(my_tuple[1:4])
+print(my_tuple[:4])
+print(my_tuple[::-1])
+
+# Iteration and Looping Through a tuple
+for i in my_tuple:
+    print(i)
+    

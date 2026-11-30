@@ -47,3 +47,25 @@ print(student.items())  # Output: dict_items([('name', 'Harshit'), ('age', 23)])
 # Iterating Through a Dictionary
 for key, value in student.items():
     print(f"{key}: {value}")
+
+# Dictionary Comprehension
+# We can create a new dictionary by using dictionary comprehension, which is a concise way to create
+
+# Square of numbers from 1 to 5
+squares = {x: x**2 for x in range(1, 6)}
+print(squares)  # Output: {1: 1, 2: 4, 3: 9, 4: 16, 5: 25}
+
+
+# Advanced Usage:
+# Merging Dictionaries
+d1 = {'a': 1, 'b': 2}
+d2 = {'b': 3, 'c': 4}
+merged_dict = {**d1, **d2}
+print(merged_dict)  # Output: {'a': 1, 'b': 3, 'c': 4}
+
+
+# Counter for Frequency
+from collections import Counter
+data = ['apple', 'banana', 'apple', 'orange', 'banana', 'apple']
+counter = Counter(data)
+print(counter)  # Output: Counter({'apple': 3, 'banana': 2, 'orange': 1})
